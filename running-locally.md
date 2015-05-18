@@ -1,4 +1,4 @@
-# Running the jar
+# Jar
 
 If you'd like to run it yourself then you can run the jar file by using the commands listed below:
 
