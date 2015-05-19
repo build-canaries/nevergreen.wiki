@@ -4,6 +4,7 @@ Welcome to the Nevergreen wiki!
 
 * [Security](security)
 * [Running locally](running-locally)
+* [Finding your CCTray xml](find-cctray)
 
 # Developers
 
