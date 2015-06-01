@@ -6,6 +6,10 @@ You'll need the follow tools installed to run locally:
 * [Node](https://nodejs.org/)
 * [Leiningen](http://leiningen.org/)
 
+## Node
+
+It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node.
+
 ## Mac OSX
 
 These tools can be easily installed on OSX using [Homebrew](http://brew.sh/).
