@@ -10,6 +10,9 @@ You'll need the follow tools installed to run locally:
 
 It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node.
 
+If you run into any problems when running npm install you may want to run `ulimit -n`
+If this is low eg. 256 try updating it with `ulimit -n 1024`
+
 ## Mac OSX
 
 These tools can be easily installed on OSX using [Homebrew](http://brew.sh/).
