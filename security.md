@@ -10,7 +10,7 @@ The username and encrypted password gets sent to Nevergreen during API calls for
 
 # What does Nevergreen need to access?
 
-Nevergreen only needs access to the `cctray xml feed` from your CI server. 
+Nevergreen only needs access to the [cctray xml feed](https://github.com/build-canaries/nevergreen/wiki/find-cctray) from your CI server. 
 
 ## How can I lock down Nevergreen access?
 
