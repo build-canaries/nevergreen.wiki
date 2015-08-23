@@ -33,3 +33,7 @@ AES_KEY="some-generated-key" java -jar nevergreen-standalone.jar
 # Docker
 
 Nevergreen is also available on Dockerhub. You can access it [here](https://registry.hub.docker.com/u/buildcanariesteam/nevergreen/).
+
+# OS Package
+
+You can also generate OS packages such as RPMs and DEBs using the [nevergreen-ospackage repo](https://github.com/build-canaries/nevergreen-ospackage)
