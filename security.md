@@ -1,8 +1,8 @@
 # What does Nevergreen store locally?
 
-Usernames and passwords can be entered to allow Nevergreen to authenticate itself with your server. Any passwords entered will be sent to the Nevergreen server for encryption, only the encrypted value will be stored in local storage. Usernames will get stored in plain text.
+Usernames and passwords can be entered to allow Nevergreen to authenticate itself with your CI server. Every password entered will be sent to the Nevergreen server for encryption, only the encrypted value will be stored client-side, in local storage. Usernames will be stored in plain text.
 
-## How is the username & password used?
+## How are the username & password used?
 
 The username and encrypted password gets sent to Nevergreen during API calls for projects. The password gets decrypted and passed onto your server using [basic auth](https://en.wikipedia.org/wiki/Basic_access_authentication) to authenticate Nevergreen as the given user.
 
@@ -24,6 +24,6 @@ See the documentation for your CI server to learn how to create a read only user
 
 ### Adding a proxy for access control
 
-Adding a reverse proxy such as [nginx](http://nginx.org/en/) or [HAProxy](http://www.haproxy.org/) would allow you to lock down access to only the cctray xml feed over https with basic auth. If additional security was required it could easily be layered on top of this basic set up, such as whitelisting.
+Adding a reverse proxy such as [nginx](http://nginx.org/en/) or [HAProxy](http://www.haproxy.org/) would allow you to lock down access to only the cctray xml feed over https with basic auth. If additional security was required it could easily be layered on top of this basic set up, techniques such as whitelisting.
 
-This is the recommended approach as it allows you to completely lock down access and doesn't require your CI server to be exposed outside your internal network at all.
+This is the recommended approach as it allows you to completely lock down access and doesn't require your CI server to be exposed outside of your internal network at all.
