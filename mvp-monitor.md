@@ -6,6 +6,7 @@ The following commands allow you to run it over http:
 
 ```
 git clone git@gist.github.com:f10519c100f576c7169a.git mvp-monitor
+cd mvp-monitor
 python -m SimpleHTTPServer
 open http://localhost:8000/mvp-monitor.html
 ```
