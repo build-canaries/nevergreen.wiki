@@ -3,7 +3,7 @@
 If you'd like to run it yourself then you can run the jar file by using the commands listed below:
 
 ```
-wget https://github.com/build-canaries/nevergreen/releases/download/v0.5.0/nevergreen-standalone.jar
+wget https://github.com/build-canaries/nevergreen/releases/download/v0.7.0/nevergreen-standalone.jar
 java -jar nevergreen-standalone.jar
 ```
 
