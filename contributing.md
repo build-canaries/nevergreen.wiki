@@ -41,3 +41,4 @@ Ensure your node version matches the version listed in the .nvmrc file
 * [George Gray](https://github.com/mrgeorgegray) - UI
 * [Manasi Kulkarni](https://github.com/manasik) - Developer
 * [Livingston Samuel](https://github.com/livingston) - UI
+* [Jimmy Thompson](https://github.com/jimmythompson) - Developer
