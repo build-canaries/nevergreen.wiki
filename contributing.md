@@ -23,7 +23,7 @@ Once you are ready, run the [pre-push.sh](https://github.com/build-canaries/neve
 
 # Icon font
 
-The icon font is from [IcoMoon](https://icomoon.io/) and only includes the current set of icons used. If you wish to include more fonts you can upload the [icomoon.json](https://github.com/build-canaries/nevergreen/blob/master/resources/public/fonts/icomoon.json) file into the [IcoMoon App](https://icomoon.io/app/#/projects) to recreate the Nevergreen project and get the correct set of icons.
+The icon font is from IcoMoon and only includes the current set of icons used. If you wish to include more fonts you can upload the [icomoon.json](https://github.com/build-canaries/nevergreen/blob/master/resources/public/fonts/icomoon.json) file into the [IcoMoon App](https://icomoon.io/app/#/projects) to recreate the Nevergreen project and get the correct set of icons.
 
 To actually update the font in the repo you'll need to: 
 
