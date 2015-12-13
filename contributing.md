@@ -28,7 +28,7 @@ The icon font is from [IcoMoon](https://icomoon.io/) and only includes the curre
 To actually update the font in the repo you'll need to: 
 
 1. [Generate Font](https://icomoon.io/app/#/select/font) in the IcoMoon App and download the zip it creates.
-2. Overwrite the files in [resources/public/fonts](https://github.com/build-canaries/nevergreen/blob/master/resources/public/fonts) with the corresponding files from the zip
+2. Overwrite the files in [resources/public/fonts](https://github.com/build-canaries/nevergreen/blob/master/resources/public/fonts) with the corresponding files in the fonts folder from the zip
 3. Overwrite the contents of [_icon_font.scss](https://github.com/build-canaries/nevergreen/blob/master/src/scss/base/_icon_font.scss) with the contents of 'style.css' from the zip
 4. Re-download the project from the [IcoMoon projects page](https://icomoon.io/app/#/projects) and update [icomoon.json] (https://github.com/build-canaries/nevergreen/blob/master/resources/public/fonts/icomoon.json) file
 
