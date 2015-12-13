@@ -21,6 +21,12 @@ information.
 
 Once you are ready, run the ```pre-push.sh``` which mimics what the CI server will build.
 
+# Icon font
+
+The icon font is from [IcoMoon](https://icomoon.io/) and only includes the current set of icons used. If you wish to include more fonts you can upload the [icomoon.json](https://github.com/build-canaries/nevergreen/blob/master/resources/public/fonts/icomoon.json) file into the [IcoMoon App](https://icomoon.io/app/#/projects) to recreate the Nevergreen project and get the correct set of icons.
+
+**Don't forget to re-download the updated project file and check it into the repository!**
+
 # Releases
 
 Alphabetically using the [Crayola colours](http://en.wikipedia.org/wiki/List_of_Crayola_crayon_colors), but not any green variations naturally!
