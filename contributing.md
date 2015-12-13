@@ -16,10 +16,10 @@ These tools can be easily installed on OSX using [Homebrew](http://brew.sh/).
 
 # Run locally
 
-You can run the `develop.sh` script to automatically watch all the sources and run tests, see the script for more
+You can run the [develop.sh](https://github.com/build-canaries/nevergreen/blob/master/develop.sh) script to automatically watch all the sources and run tests, see the script for more
 information.
 
-Once you are ready, run the ```pre-push.sh``` which mimics what the CI server will build.
+Once you are ready, run the [pre-push.sh](https://github.com/build-canaries/nevergreen/blob/master/pre-push.sh) which mimics what the CI server will build.
 
 # Icon font
 
@@ -41,7 +41,7 @@ Alphabetically using the [Crayola colours](http://en.wikipedia.org/wiki/List_of_
 If you run into any problems when running npm install you may want to run `ulimit -n`
 If this is low eg. 256 try updating it with `ulimit -n 1024`
 
-Ensure your node version matches the version listed in the .nvmrc file
+Ensure your node version matches the version listed in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file
 
 # Contributors
 
