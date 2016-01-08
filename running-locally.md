@@ -1,9 +1,14 @@
 # Jar
 
-If you'd like to run it yourself then you can run the jar file by using the commands listed below:
+If you'd like to run it yourself the easiest way is to download and run the jar file. You can manually download the [latest release](https://github.com/build-canaries/nevergreen/releases/latest) from GitHub or run the following command from the command line to download:
 
 ```
 wget $( curl https://api.github.com/repos/build-canaries/nevergreen/releases/latest | grep browser_download_url | head -n 1 | cut -d '"' -f 4 )
+```
+
+Then you can run the jar using the follow standard java jar command:
+
+```
 java -jar nevergreen-standalone.jar
 ```
 
@@ -30,10 +35,12 @@ If you are using authentication with your CI server, it is strongly recommended 
 AES_KEY="some-generated-key" java -jar nevergreen-standalone.jar
 ```
 
-# Docker
+# More advanced installations
 
-Nevergreen is also available on Dockerhub. You can access it [here](https://registry.hub.docker.com/u/buildcanariesteam/nevergreen/).
+## Docker
 
-# OS Package
+You can also run locally by using Docker. The Nevergreen dockerfile is also available on [Dockerhub](https://registry.hub.docker.com/u/buildcanariesteam/nevergreen/).
+
+## OS Package
 
 You can also generate OS packages such as RPMs and DEBs using the [nevergreen-ospackage repo](https://github.com/build-canaries/nevergreen-ospackage)
