@@ -5,12 +5,15 @@
 ```
 POST /api/projects/all
 
-{
-  url: string,
-  username: string,
-  password: string,
-  serverType: string
-}
+[
+  {
+    url: string,
+    username: string,
+    password: string,
+    serverType: string
+  },
+  ...
+]
 ```
 
 ## Interesting
