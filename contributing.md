@@ -48,6 +48,10 @@ If this is low eg. 256 try updating it with `ulimit -n 1024`
 
 Ensure your node version matches the version listed in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file
 
+## ./develop.sh fails to execute with Clojure exception
+* Delete .lein-env from the nevergreen repository
+* Run `lein clean` and then `./develop.sh`
+
 # Contributors
 
 * [Christopher Martin](https://github.com/GentlemanHal) - Founder / Developer
