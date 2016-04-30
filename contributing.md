@@ -62,3 +62,4 @@ Ensure your node version matches the version listed in the [.nvmrc](https://gith
 * [Manasi Kulkarni](https://github.com/manasik) - Developer
 * [Livingston Samuel](https://github.com/livingston) - UI
 * [Jimmy Thompson](https://github.com/jimmythompson) - Developer
+* [Darren Haken](https://github.com/darrenhaken) - Developer
