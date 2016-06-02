@@ -14,7 +14,7 @@ It's recommended to install [Node Version Manager](https://github.com/creationix
 
 These tools can be easily installed on OSX using [Homebrew](http://brew.sh/).
 
-# Run locally
+# Starting the server
 
 You can run the [develop.sh](https://github.com/build-canaries/nevergreen/blob/master/develop.sh) script to automatically watch all the sources and run tests, see the script for more
 information.
