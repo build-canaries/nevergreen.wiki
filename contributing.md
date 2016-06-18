@@ -8,7 +8,7 @@ You'll need the follow tools installed to run locally:
 
 ## Node
 
-It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node.
+It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node. If you choose to install Node manually the correct version can be found in the ```.nvmrc``` file.
 
 ## Mac OSX
 
@@ -16,8 +16,7 @@ These tools can be easily installed on OSX using [Homebrew](http://brew.sh/).
 
 # Starting the server
 
-You can run the [develop.sh](https://github.com/build-canaries/nevergreen/blob/master/develop.sh) script to automatically watch all the sources and run tests, see the script for more
-information.
+You can run the [develop.sh](https://github.com/build-canaries/nevergreen/blob/master/develop.sh) script to automatically watch all the sources and run tests, see the script for more information.
 
 Once you are ready, run the [pre-push.sh](https://github.com/build-canaries/nevergreen/blob/master/pre-push.sh) which mimics what the CI server will build.
 
