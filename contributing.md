@@ -10,9 +10,17 @@ You'll need the follow tools installed to run locally:
 
 It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node. If you choose to install Node manually the correct version can be found in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
 
+## Leiningen
+
+The repo includes a [lein.sh](https://github.com/build-canaries/nevergreen/blob/master/lein.sh) script that will automatically download the latest version of Leiningen if you don't already have it installed.
+
 ## Mac OSX
 
 These tools can be easily installed on OSX using [Homebrew](http://brew.sh/).
+
+## Windows
+
+The core team has never tried building on a Windows machine. Please help out by updating this section if any special steps are required!
 
 # Starting the server
 
