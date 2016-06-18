@@ -8,7 +8,7 @@ You'll need the follow tools installed to run locally:
 
 ## Node
 
-It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node. If you choose to install Node manually the correct version can be found in the ```.nvmrc``` file.
+It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node. If you choose to install Node manually the correct version can be found in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
 
 ## Mac OSX
 
@@ -42,14 +42,13 @@ Alphabetically using the [Crayola colours](http://en.wikipedia.org/wiki/List_of_
 
 # Some gotchas
 
-If you run into any problems when running npm install you may want to run `ulimit -n`
-If this is low eg. 256 try updating it with `ulimit -n 1024`
+## Building/running the client errors
 
-Ensure your node version matches the version listed in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file
+Try running `ulimit -n` and if this is low (e.g. 256) try updating it with `ulimit -n 1024`.
 
-## ./develop.sh fails to execute with Clojure exception
-* Delete .lein-env from the nevergreen repository
-* Run `lein clean` and then `./develop.sh`
+Ensure your node version matches the version listed in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
+
+Try deleting your `node_modules` folder and re-running `npm install`.
 
 # Contributors
 
