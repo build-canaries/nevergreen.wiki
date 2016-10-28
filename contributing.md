@@ -4,7 +4,6 @@ You'll need the follow tools installed to run locally:
 
 * [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Node](https://nodejs.org/)
-* [Leiningen](http://leiningen.org/)
 
 ## Node
 
