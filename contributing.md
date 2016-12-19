@@ -4,10 +4,19 @@ You'll need the follow tools installed to run locally:
 
 * [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Node](https://nodejs.org/)
+* [ChromeDriver](https://sites.google.com/a/chromium.org/chromedriver/)
+
+## Java
+
+You will need at least [Java 6](http://clojure.org/guides/getting_started), however it's recommended to install Java 8 as this is what the CI pipeline uses.
 
 ## Node
 
 It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node. If you choose to install Node manually the correct version can be found in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
+
+## ChromeDriver
+
+It's recommended to install version 2.24 as this is what the CI pipeline uses. It needs to be exported and available on your path for the `pre-push.sh` script to work correctly.
 
 ## Leiningen
 
