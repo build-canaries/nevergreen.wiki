@@ -12,7 +12,11 @@ You will need at least [Java 6](http://clojure.org/guides/getting_started), howe
 
 ## Node
 
-It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node. If you choose to install Node manually the correct version can be found in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
+It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node. 
+
+If you choose to install Node manually the correct version can be found in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
+
+**Note for Mac OSX users**, installing nvm via Homebrew is not recommended by the nvm team, you should use their [install script](https://github.com/creationix/nvm#install-script) instead.
 
 ## ChromeDriver
 
@@ -25,8 +29,6 @@ The repo includes a [lein.sh](https://github.com/build-canaries/nevergreen/blob/
 ## Mac OSX
 
 These tools can be easily installed on OSX using [Homebrew](http://brew.sh/).
-
-Note: installing nvm via Homebrew is not recommended by the nvm team, you should use their [install script](https://github.com/creationix/nvm#install-script) instead.
 
 ## Windows
 
@@ -62,11 +64,11 @@ Alphabetically using the [Crayola colours](http://en.wikipedia.org/wiki/List_of_
 
 ## Building/running the client errors
 
-Try running `ulimit -n` and if this is low (e.g. 256) try updating it with `ulimit -n 1024`.
+* Try running `ulimit -n` and if this is low (e.g. 256) try updating it with `ulimit -n 1024`.
 
-Ensure your node version matches the version listed in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
+* Ensure your node version matches the version listed in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
 
-Try deleting your `node_modules` folder and re-running `npm install`.
+* Try deleting your `node_modules` folder and re-running `npm install`.
 
 # Contributors
 
