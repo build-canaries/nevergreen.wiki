@@ -26,6 +26,8 @@ The repo includes a [lein.sh](https://github.com/build-canaries/nevergreen/blob/
 
 These tools can be easily installed on OSX using [Homebrew](http://brew.sh/).
 
+Note: installing nvm via Homebrew is not recommended by the nvm team, you should use their [install script](https://github.com/creationix/nvm#install-script) instead.
+
 ## Windows
 
 The core team has never tried building on a Windows machine. Please help out by updating this section if any special steps are required!
