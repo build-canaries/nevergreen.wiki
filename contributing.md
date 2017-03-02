@@ -4,7 +4,8 @@ You'll need the follow tools installed to run locally:
 
 * [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Node](https://nodejs.org/)
-* [ChromeDriver](https://sites.google.com/a/chromium.org/chromedriver/)
+* [Chrome](https://www.google.co.uk/chrome/browser/desktop/index.html)
+* [Firefox](https://www.mozilla.org/en-GB/firefox/new/)
 
 ## Java
 
@@ -18,9 +19,13 @@ If you choose to install Node manually the correct version can be found in the [
 
 **Note for Mac OSX users**, installing nvm via Homebrew is not recommended by the nvm team, you should use their [install script](https://github.com/creationix/nvm#install-script) instead.
 
-## ChromeDriver
+## Chrome & Firefox
 
-It's recommended to install version 2.24 as this is what the CI pipeline uses. It needs to be exported and available on your path for the `pre-push.sh` script to work correctly.
+Both of these browsers are required as the [pre-push.sh](https://github.com/build-canaries/nevergreen/blob/master/pre-push.sh) script will attempt to run the functional tests in both of these browsers.
+
+### Drivers
+
+We use [WebDriverManager](https://github.com/bonigarcia/webdrivermanager) to automatically download the latest drivers so you shouldn't need to install these manually.
 
 ## Leiningen
 
