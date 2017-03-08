@@ -75,6 +75,10 @@ Alphabetically using the [Crayola colours](http://en.wikipedia.org/wiki/List_of_
 
 * Try deleting your `node_modules` folder and re-running `npm install`.
 
+## Functional tests failing to start
+
+* Check if the `selenium-support` and `selenium-java` server test dependencies are up to date in the `project.clj` file.
+
 # Contributors
 
 * [Christopher Martin](https://github.com/GentlemanHal) - Founder / Developer
