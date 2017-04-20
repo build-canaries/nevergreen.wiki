@@ -39,7 +39,7 @@ These tools can be easily installed on OSX using [Homebrew](http://brew.sh/).
 
 The core team has never tried building on a Windows machine. Please help out by updating this section if any special steps are required!
 
-# Starting the server
+# Starting the server
 
 You can run the [develop.sh](https://github.com/build-canaries/nevergreen/blob/master/develop.sh) script to automatically watch all the sources and recompile, see the script for more information.
 
@@ -60,10 +60,6 @@ To actually update the font in the repo you'll need to:
 3. Overwrite the contents of [icon_font.scss](https://github.com/build-canaries/nevergreen/blob/master/src/client/common/fonts/icon-font.scss) with the contents of 'style.css' from the zip
   1. Update the paths to include 'icons' e.g. `fonts/icomoon.eot` should be updated to `common/fonts/icons/icomoon.eot`
 4. Re-download the project from the [IcoMoon projects page](https://icomoon.io/app/#/projects) and update [icomoon.json] (https://github.com/build-canaries/nevergreen/blob/master/src/client/common/fonts/icons/icomoon.json) file
-
-# Releases
-
-Alphabetically using the [Crayola colours](http://en.wikipedia.org/wiki/List_of_Crayola_crayon_colors), but not any green variations naturally!
 
 # Some gotchas
 
