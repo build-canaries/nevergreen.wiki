@@ -13,3 +13,6 @@ You can find your *cctray.xml* at these locations
  CruiseControl       |  `http://cc.java.servername:8080/cctray.xml`
  CruiseControl.NET   |  `http://cc.net.servername/XmlStatusReport.aspx`
  Solano CI           |  `http://api.tddium.com/cc/long_uuid_string/cctray.xml`
+ Gitlab CI           | Does not support cctray.xml but an [issue has been raised to add support](https://gitlab.com/gitlab-org/gitlab-ce/issues/26858)
+ Concourse           | Does not support cctray.xml but an [issue has been raised to add support](https://github.com/concourse/concourse/issues/438)
+ Bamboo              | Does not natively support cctray.xml but an [unsupported plugin exists](https://marketplace.atlassian.com/plugins/com.atlassian.plugins.bamboo.cctray.cctray-bamboo-plugin/server/overview)
