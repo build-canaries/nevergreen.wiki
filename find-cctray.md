@@ -1,4 +1,4 @@
-You can find your *cctray.xml* at these locations
+You can find your *CCTray XML* at these locations for different CI servers
 
  CI Server           | Location
  ------------------- | -----------------------------------------------------
