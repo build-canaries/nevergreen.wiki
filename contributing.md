@@ -45,6 +45,8 @@ The core team has never tried building on a Windows machine. Please help out by 
 
 You can run the [develop.sh](https://github.com/build-canaries/nevergreen/blob/master/develop.sh) script to automatically watch all the sources and recompile, see the script for more information.
 
+As we serve the static files from the Clojure backend, hot reloading is currently not supported, so you'll need to manually refresh to see any changes in the browser.
+
 Once you are ready, run the [pre-push.sh](https://github.com/build-canaries/nevergreen/blob/master/pre-push.sh) which mimics what the CI server will build.
 
 # Fonts
