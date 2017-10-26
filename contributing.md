@@ -9,7 +9,9 @@ You'll need the follow tools installed to run locally:
 
 ## Java
 
-You will need at least [Java 6](http://clojure.org/guides/getting_started), however it's recommended to install Java 8 as this is what the CI pipeline uses.
+You will need at least [Java 6](http://clojure.org/guides/getting_started), however it's recommended to install Java 8 as this is what the CI pipeline and production uses.
+
+**Note**, I had some issues when trying to use Java 9 which resulted in me given up and rolling back to Java 8. If you are able to get it working please update this guide with instructions.
 
 ## Node
 
