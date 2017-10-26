@@ -16,3 +16,5 @@ You can find your *CCTray XML* at these locations for different CI servers
  Gitlab CI           | Does not support cctray.xml but an [issue has been raised to add support](https://gitlab.com/gitlab-org/gitlab-ce/issues/26858)
  Concourse           | Does not support cctray.xml but an [issue has been raised to add support](https://github.com/concourse/concourse/issues/438)
  Bamboo              | Does not natively support cctray.xml but an [unsupported plugin exists](https://marketplace.atlassian.com/plugins/com.atlassian.plugins.bamboo.cctray.cctray-bamboo-plugin/server/overview)
+
+Don't see your CI server on this list? Please help us out by adding an entry if it supports the CCTray XML format.
