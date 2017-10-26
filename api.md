@@ -1,1 +1,3 @@
 A [Postman](https://www.getpostman.com/) collection exists in the repository under the `docs` folder that can be used to easily test out the API.
+
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/ca8a5df3ed01f2a5c0e9#?env%5Bstaging%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoibmV2ZXJncmVlbl9ob3N0IiwidmFsdWUiOiJodHRwczovL3N0YWdpbmcubmV2ZXJncmVlbi5pbyIsInR5cGUiOiJ0ZXh0In1d)
