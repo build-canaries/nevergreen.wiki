@@ -76,7 +76,7 @@ To actually update the font in the repo you'll need to:
 
 * Try deleting your `node_modules` folder and re-running `npm install`.
 
-* If you get `npm command not found` try re-running the `develop.sh` or `pre-push.sh` script again. 
+* If you get `npm command not found` while running the `develop.sh` or `pre-push.sh` scripts its because the script has installed the correct version of node for you via `nvm`. You'll need to restart your shell or source your `.bashrc` file.
 
 ## Functional tests failing to start
 
