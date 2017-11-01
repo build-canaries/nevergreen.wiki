@@ -76,6 +76,8 @@ To actually update the font in the repo you'll need to:
 
 * Try deleting your `node_modules` folder and re-running `npm install`.
 
+* If you get `npm command not found` try re-running the `develop.sh` or `pre-push.sh` script again. 
+
 ## Functional tests failing to start
 
 * Check if the `selenium-support` and `selenium-java` server test dependencies are up to date in the `project.clj` file.
