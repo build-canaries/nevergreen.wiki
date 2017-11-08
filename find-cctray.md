@@ -4,14 +4,14 @@ You can find your *CCTray XML* at these locations for different CI servers
  ------------------- | -----------------------------------------------------
  Jenkins             | `/cc.xml`
  Hudson              | `/cc.xml`
- Travis CI           | `http://travis-ci.org/:ownername/:repositoryname/cc.xml`
+ Travis CI           | `/:ownername/:repositoryname/cc.xml`
  GO                  | `/go/cctray.xml`
- CircleCI            | `https://circleci.com/cc.xml?circle-token=:circle-token`
+ CircleCI            | `/cc.xml?circle-token=:circle-token`
  TeamCity            | `/guestAuth/app/rest/cctray/projects.xml`
  CruiseControl.rb    | `/XmlStatusReport.aspx`
  CruiseControl       | `/cctray.xml`
  CruiseControl.NET   | `/XmlStatusReport.aspx`
- Solano CI           | `http://api.tddium.com/cc/long_uuid_string/cctray.xml`
+ Solano CI           | `/cc/:long_uuid_string/cctray.xml`
  Semaphore CI        | `/api/v1/projects/:hash_id/cc.xml?auth_token=:auth_token&ccmenu=cc.xml`
  Gitlab CI           | Does not support cctray.xml but an [issue has been raised to add support](https://gitlab.com/gitlab-org/gitlab-ce/issues/26858)
  Concourse           | Does not support cctray.xml but an [issue has been raised to add support](https://github.com/concourse/concourse/issues/438)
