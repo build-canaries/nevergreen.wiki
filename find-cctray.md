@@ -6,13 +6,14 @@ You can find your *CCTray XML* at these locations for different CI servers
  Hudson              | `/cc.xml`
  Travis CI           | `/:ownername/:repositoryname/cc.xml`
  GO                  | `/go/cctray.xml`
- CircleCI            | `/cc.xml?circle-token=:circle-token`
+ CircleCI            | `/cc.xml?circle-token=:token`
  TeamCity            | `/guestAuth/app/rest/cctray/projects.xml`
  CruiseControl.rb    | `/XmlStatusReport.aspx`
  CruiseControl       | `/cctray.xml`
  CruiseControl.NET   | `/XmlStatusReport.aspx`
  Solano CI           | `/cc/:long_uuid_string/cctray.xml`
  Semaphore CI        | `/api/v1/projects/:hash_id/cc.xml?auth_token=:auth_token&ccmenu=cc.xml`
+ Buildkite           | `/:organization-slug.xml?access_token=:token`
  Gitlab CI           | Does not support cctray.xml but an [issue has been raised to add support](https://gitlab.com/gitlab-org/gitlab-ce/issues/26858)
  Concourse           | Does not support cctray.xml but an [issue has been raised to add support](https://github.com/concourse/concourse/issues/438)
  Bamboo              | Does not natively support cctray.xml but an [unsupported plugin exists](https://marketplace.atlassian.com/plugins/com.atlassian.plugins.bamboo.cctray.cctray-bamboo-plugin/server/overview)
