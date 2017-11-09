@@ -15,6 +15,7 @@ You can find your *CCTray XML* at these locations for different CI servers
  Semaphore CI        | `/api/v1/projects/:hash_id/cc.xml?auth_token=:auth_token&ccmenu=cc.xml`
  Buildkite           | `/:organization-slug.xml?access_token=:token`
  Drone               | `/api/badges/:owner/:name/cc.xml`
+ Wercker             | `/api/v2/applications/:project-id/cc/build`
  Gitlab CI           | Does not support cctray.xml but an [issue has been raised to add support](https://gitlab.com/gitlab-org/gitlab-ce/issues/26858)
  Concourse           | Does not support cctray.xml but an [issue has been raised to add support](https://github.com/concourse/concourse/issues/438)
  Bamboo              | Does not natively support cctray.xml but an [unsupported plugin exists](https://marketplace.atlassian.com/plugins/com.atlassian.plugins.bamboo.cctray.cctray-bamboo-plugin/server/overview)
