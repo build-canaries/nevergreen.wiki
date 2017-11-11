@@ -5,7 +5,7 @@ You can find your *CCTray XML* at these locations for different CI servers
  Jenkins             | `/cc.xml`
  Hudson              | `/cc.xml`
  Travis CI           | `/:ownername/:repositoryname/cc.xml`
- GO                  | `/go/cctray.xml`
+ GoCD                | `/go/cctray.xml`
  CircleCI            | `/cc.xml?circle-token=:token`
  TeamCity            | `/guestAuth/app/rest/cctray/projects.xml`
  CruiseControl.rb    | `/XmlStatusReport.aspx`
