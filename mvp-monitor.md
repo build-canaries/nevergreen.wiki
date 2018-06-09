@@ -5,8 +5,7 @@ If you'd like to make your own monitor page then we can provide you with a bare 
 The following commands allow you to run it over http:
 
 ```
-git clone git@gist.github.com:f10519c100f576c7169a.git mvp-monitor
-cd mvp-monitor
+curl https://gist.githubusercontent.com/GentlemanHal/f10519c100f576c7169a/raw --output mvp-monitor.html
 python -m SimpleHTTPServer
 open http://localhost:8000/mvp-monitor.html
 ```
