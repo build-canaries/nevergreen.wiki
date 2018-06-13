@@ -5,6 +5,9 @@ You'll need the follow tools installed to run locally:
 * [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Node](https://nodejs.org/)
 * [Chrome](https://www.google.co.uk/chrome/browser/desktop/index.html)
+
+Optional:
+
 * [Firefox](https://www.mozilla.org/en-GB/firefox/new/)
 
 ## Java
@@ -23,7 +26,9 @@ If you choose to install Node manually the correct version can be found in the [
 
 ## Chrome & Firefox
 
-Both of these browsers are required as the [pre-push.sh](https://github.com/build-canaries/nevergreen/blob/master/pre-push.sh) script will attempt to run the functional tests in both of these browsers.
+Chrome is required as the [pre-push.sh](https://github.com/build-canaries/nevergreen/blob/master/pre-push.sh) script will attempt to run the functional tests in that browser by default.
+
+They can optionally be run in Firefox.
 
 ### Drivers
 
@@ -44,6 +49,12 @@ The core team has never tried building on a Windows machine. Please help out by 
 # Starting the server
 
 You can run the [develop.sh](https://github.com/build-canaries/nevergreen/blob/master/develop.sh) script to automatically watch all the sources and recompile, see the script for more information.
+
+```
+./develop.sh
+```
+
+**Note**, sourcing the develop script (`. ./develop.sh`) seems to cause it to fail and hang. Currently not sure why, if anyone knows why and can supply a fix please submit a PR!
 
 As we serve the static files from the Clojure backend, hot reloading is currently not supported, so you'll need to manually refresh to see any changes in the browser.
 
@@ -84,7 +95,9 @@ We also have a label [good first issues](https://github.com/build-canaries/never
 
 * Try deleting your `node_modules` folder and re-running `npm install`.
 
-* If you get `npm command not found` while running the `develop.sh` or `pre-push.sh` scripts its because the script has installed the correct version of node for you via `nvm`. You'll need to restart your shell or source your `.bashrc` file.
+* (MacOSX) Make sure `nvm` was installed via their install script and not Homebrew.
+
+* Run develop.sh and pre-push.sh without sourcing.
 
 ## Functional tests failing to start
 
@@ -101,3 +114,4 @@ We also have a label [good first issues](https://github.com/build-canaries/never
 * [Livingston Samuel](https://github.com/livingston) - UI
 * [Jimmy Thompson](https://github.com/jimmythompson) - Developer
 * [Darren Haken](https://github.com/darrenhaken) - Developer
+* [Arunvel Sriram](https://github.com/arunvelsriram) - Developer
