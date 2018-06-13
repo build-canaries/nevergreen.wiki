@@ -113,5 +113,7 @@ We also have a label [good first issues](https://github.com/build-canaries/never
 * [Manasi Kulkarni](https://github.com/manasik) - Developer
 * [Livingston Samuel](https://github.com/livingston) - UI
 * [Jimmy Thompson](https://github.com/jimmythompson) - Developer
+* [Michal Olszewski](https://github.com/molszewski) - Developer
 * [Darren Haken](https://github.com/darrenhaken) - Developer
+* [Vinh Bachsy](https://github.com/vinh0604) - Developer
 * [Arunvel Sriram](https://github.com/arunvelsriram) - Developer
