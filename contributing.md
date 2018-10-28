@@ -77,6 +77,14 @@ To actually update the font in the repo you'll need to:
     1. You'll need to fix linting issues such as quote usage
 1. Re-download the project from the [IcoMoon projects page](https://icomoon.io/app/#/projects) and update [icomoon.json](https://github.com/build-canaries/nevergreen/blob/master/src/client/common/fonts/icons/icomoon.json) file
 
+# Schema
+
+If you make changes to the store and want those changes to be persisted between loads you will need to update the JSON schema and re-generate the validation file by calling:
+
+```
+npm run generate-schema-validator
+```
+
 # What to work on?
 
 We maintain a [list of issues/features on GitHub](https://github.com/build-canaries/nevergreen/issues). The core team will assign any issues they are working on to themselves, so anything else is fair game. If you want to try tackling an issue, make sure to leave a comment so someone else doesn't also start working on it at the same time.
