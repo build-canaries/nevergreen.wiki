@@ -27,3 +27,7 @@ See the documentation for your CI server to learn how to create a read only user
 Adding a reverse proxy such as [nginx](http://nginx.org/en/) or [HAProxy](http://www.haproxy.org/) would allow you to lock down access to only the cctray xml feed over https with basic auth. If additional security was required it could easily be layered on top of this basic set up, techniques such as whitelisting.
 
 This is the recommended approach as it allows you to completely lock down access and doesn't require your CI server to be exposed outside of your internal network at all.
+
+# Using Nevergreen from an <iframe>
+
+By default Nevergreen is not accessible via an `<iframe>` to prevent click-jacking attacks. You can override this behaviour to allow a whitelist of hosts [via an environment variable](https://github.com/build-canaries/nevergreen/wiki/running-locally#allow_iframe_from)
