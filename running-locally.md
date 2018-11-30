@@ -18,6 +18,7 @@ Nevergreen runs on port `5000` by default.
 
 * `PORT`
 * `AES_KEY`
+* `ALLOW_IFRAME_FROM`
 
 ### PORT
 
@@ -34,6 +35,19 @@ If you are using authentication with your CI server, it is strongly recommended 
 ```
 AES_KEY="some-generated-key" java -jar nevergreen-standalone.jar
 ```
+
+### ALLOW_IFRAME_FROM
+
+If you want to use Nevergreen via an `<iframe>` then you need to whitelist the hosts which will be using Nevergreen via an iframe. Once this environment variable is set it will be returned in the `content-security-policy` as the value of [`frame-ancestors`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/frame-ancestors)
+
+```
+ALLOW_IFRAME_FROM=192.168.100.115:8000 java -jar nevergreen-standalone.jar
+```
+
+This will change the http headers to change `frame-ancestors` from `'self'` to your value:
+
+`content-security-policy: default-src 'self'; .......; frame-ancestors '192.168.100.115:8000'`
+
 
 # More advanced installations
 
