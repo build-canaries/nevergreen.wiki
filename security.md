@@ -30,4 +30,4 @@ This is the recommended approach as it allows you to completely lock down access
 
 # Using Nevergreen from an <iframe>
 
-By default Nevergreen is not accessible via an `<iframe>` to prevent click-jacking attacks. You can override this behaviour to allow a whitelist of hosts [via an environment variable](https://github.com/build-canaries/nevergreen/wiki/running-locally#allow_iframe_from)
+By default Nevergreen is not accessible via an `<iframe>` to prevent [click-jacking attacks](https://www.troyhunt.com/clickjack-attack-hidden-threat-right-in/). You can override this behaviour to allow a whitelist of hosts [via an environment variable](https://github.com/build-canaries/nevergreen/wiki/running-locally#allow_iframe_from)
