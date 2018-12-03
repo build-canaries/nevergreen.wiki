@@ -82,7 +82,7 @@ To actually update the font in the repo you'll need to:
 If you make changes to the store and want those changes to be persisted between loads you will need to update the JSON schema and re-generate the validation file by calling:
 
 ```
-npm run generate-schema-validator
+npm run build:schema-validator
 ```
 
 # What to work on?
