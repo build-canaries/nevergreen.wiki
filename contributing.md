@@ -14,7 +14,7 @@ Optional:
 
 You will need at least [Java 6](http://clojure.org/guides/getting_started), however it's recommended to install Java 8 as this is what the CI pipeline and production uses.
 
-**Note**, I had some issues when trying to use Java 9 which resulted in me given up and rolling back to Java 8. If you are able to get it working please update this guide with instructions.
+**Note**, Java9 fails our clojure linting and is not supported at present when compiling.
 
 ## Node
 
@@ -23,16 +23,6 @@ It's recommended to install [Node Version Manager](https://github.com/creationix
 If you choose to install Node manually the correct version can be found in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
 
 **Note for Mac OSX users**, installing nvm via Homebrew is not recommended by the nvm team, you should use their [install script](https://github.com/creationix/nvm#install-script) instead.
-
-## Chrome & Firefox
-
-Chrome is required as the [pre-push.sh](https://github.com/build-canaries/nevergreen/blob/master/pre-push.sh) script will attempt to run the functional tests in that browser by default.
-
-They can optionally be run in Firefox.
-
-### Drivers
-
-We use [WebDriverManager](https://github.com/bonigarcia/webdrivermanager) to automatically download the latest drivers so you shouldn't need to install these manually.
 
 ## Leiningen
 
@@ -106,10 +96,6 @@ We also have a label [good first issues](https://github.com/build-canaries/never
 * (MacOSX) Make sure `nvm` was installed via their install script and not Homebrew.
 
 * Run develop.sh and pre-push.sh without sourcing.
-
-## Functional tests failing to start
-
-* Check if the `selenium-support` and `selenium-java` server test dependencies are up to date in the `project.clj` file.
 
 # Contributors
 
