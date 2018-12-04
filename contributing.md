@@ -4,11 +4,6 @@ You'll need the follow tools installed to run locally:
 
 * [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Node](https://nodejs.org/)
-* [Chrome](https://www.google.co.uk/chrome/browser/desktop/index.html)
-
-Optional:
-
-* [Firefox](https://www.mozilla.org/en-GB/firefox/new/)
 
 ## Java
 
