@@ -86,11 +86,13 @@ We also have a label [good first issues](https://github.com/build-canaries/never
 
 * Ensure your node version matches the version listed in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
 
+* If you previously installed node not via `nvm` your path might not get update correctly even if you install node for Nevergreen using `nvm`. Check your `~/.bashrc` or `~/.bash_profile` files to see if they manually add a path to node.
+
 * Try deleting your `node_modules` folder and re-running `npm install`.
 
 * (MacOSX) Make sure `nvm` was installed via their install script and not Homebrew.
 
-* Run develop.sh and pre-push.sh without sourcing.
+* Run `develop.sh` and `pre-push.sh` without sourcing.
 
 # Contributors
 
