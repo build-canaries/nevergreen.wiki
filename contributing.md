@@ -94,10 +94,6 @@ We also have a label [good first issues](https://github.com/build-canaries/never
 
 * Run `develop.sh` and `pre-push.sh` without sourcing.
 
-## Building/running the server errors
-
-* You must be using Java 8, older versions of Java are not supported by Clojure and newer versions are currently causing issues with our linting.
-
 # Contributors
 
 * [Christopher Martin](https://github.com/GentlemanHal) - Founder / Developer
