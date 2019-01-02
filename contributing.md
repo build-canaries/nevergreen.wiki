@@ -7,9 +7,9 @@ You'll need the follow tools installed to run locally:
 
 ## Java
 
-You will need Java 8 as that is required by [Clojure 1.10](http://clojure.org/guides/getting_started).
+You will need at least Java 8 as that is required by [Clojure 1.10](http://clojure.org/guides/getting_started).
 
-**Note**: Java 9 fails our Clojure linting and is not supported at present when compiling.
+The [jabba Java version manager](https://github.com/shyiko/jabba) is supported and can be used to install the correct version of Java.
 
 ## Node
 
