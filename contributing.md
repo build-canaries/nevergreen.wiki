@@ -5,6 +5,10 @@ You'll need the follow tools installed to run locally:
 * [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Node](https://nodejs.org/)
 
+The following tools are optional but recommended:
+
+* [CircleCI CLI](https://circleci.com/docs/2.0/local-cli/)
+
 ## Java
 
 You will need at least Java 8 as that is required by [Clojure 1.10](http://clojure.org/guides/getting_started).
@@ -18,6 +22,10 @@ It's recommended to install [Node Version Manager](https://github.com/creationix
 If you choose to install Node manually the correct version can be found in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
 
 **Note for Mac OSX users**, installing nvm via Homebrew is not recommended by the nvm team, you should use their [install script](https://github.com/creationix/nvm#install-script) instead.
+
+## CircleCI CLI
+
+This can be used to validate the CircleCI configuration file is valid before pushing. See https://circleci.com/docs/2.0/local-cli/ for full details on installing and usage.
 
 ## Leiningen
 
