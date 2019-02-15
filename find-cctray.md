@@ -22,5 +22,6 @@ You can find your *CCTray XML* at these locations for different CI servers
 [AppVeyor](https://www.appveyor.com/) | Does not support cctray.xml but an [issue has been raised to add support](https://github.com/appveyor/ci/issues/67)
 [Codeship](https://codeship.com/) | Does not support cctray.xml but an [issue has been raised to add support](https://community.codeship.com/t/cctray-or-catlight-io-support-on-codeship-pro/6275)
 [Codefresh](https://codefresh.io/) | Not supported?
+[Buildbot](https://buildbot.net/) | Not supported?
 
 Don't see your CI server on this list? Please help us out by adding an entry if it supports the CCTray XML format.
