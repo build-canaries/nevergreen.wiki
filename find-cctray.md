@@ -25,5 +25,6 @@ You can find your *CCTray XML* at these locations for different CI servers
 [Buildbot](https://buildbot.net/) | Not supported?
 [Buddy](https://buddy.works/) | Not supported?
 [Buddybuild](https://www.buddybuild.com/) | `/v1/ccmenu?access_token=:api_token`
+[Vexor](https://vexor.io/) | Not supported?
 
 Don't see your CI server on this list? Please help us out by adding an entry if it supports the CCTray XML format.
