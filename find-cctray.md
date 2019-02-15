@@ -16,9 +16,9 @@ You can find your *CCTray XML* at these locations for different CI servers
  [Buildkite](https://buildkite.com/) | `/:organization-slug.xml?access_token=:token`
  [Drone](https://drone.io/) | `/api/badges/:owner/:name/cc.xml`
  [Wercker](http://wercker.com/) | `/api/v2/applications/:project-id/cc/build`
- [Gitlab CI](https://about.gitlab.com/product/continuous-integration/) | Does not support cctray.xml but an [issue has been raised to add support](https://gitlab.com/gitlab-org/gitlab-ce/issues/26858)
+ [Gitlab CI](https://about.gitlab.com/product/continuous-integration/) | Not supported, but an [issue has been raised to add support](https://gitlab.com/gitlab-org/gitlab-ce/issues/26858)
  [Concourse](https://concourse-ci.org/) | Not supported, but an [issue has been raised to add support](https://github.com/concourse/concourse/issues/438)
- [Bamboo](https://www.atlassian.com/software/bamboo) | Not natively supported, but an [unsupported plugin exists](https://marketplace.atlassian.com/plugins/com.atlassian.plugins.bamboo.cctray.cctray-bamboo-plugin/server/overview)
+ [Bamboo](https://www.atlassian.com/software/bamboo) | Not supported, but an [unsupported plugin exists](https://marketplace.atlassian.com/plugins/com.atlassian.plugins.bamboo.cctray.cctray-bamboo-plugin/server/overview)
 [AppVeyor](https://www.appveyor.com/) | Not supported, but an [issue has been raised to add support](https://github.com/appveyor/ci/issues/67)
 [Codeship](https://codeship.com/) | Not supported, but an [issue has been raised to add support](https://community.codeship.com/t/cctray-or-catlight-io-support-on-codeship-pro/6275)
 [Codefresh](https://codefresh.io/) | Not supported?
