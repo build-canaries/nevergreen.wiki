@@ -24,5 +24,6 @@ You can find your *CCTray XML* at these locations for different CI servers
 [Codefresh](https://codefresh.io/) | Not supported?
 [Buildbot](https://buildbot.net/) | Not supported?
 [Buddy](https://buddy.works/) | Bot supported?
+[Buddybuild](https://www.buddybuild.com/) | `/v1/ccmenu?access_token=:api_token`
 
 Don't see your CI server on this list? Please help us out by adding an entry if it supports the CCTray XML format.
