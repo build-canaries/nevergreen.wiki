@@ -48,6 +48,12 @@ This will change the http headers to change `frame-ancestors` from `'self'` to y
 
 `content-security-policy: default-src 'self'; .......; frame-ancestors '192.168.100.115:8000'`
 
+### ALLOW_GITLAB_SNIPPETS_FROM
+
+If you want to use Nevergreen to talk to a self-hosted GitLab instance to allow for configuration backups, you'll need to whitelist your host(s). Once this environment variable is set it will be present in the [`Content-Security-Policy`](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) in the `connect-src` section.
+
+```
+ALLOW_GITLAB_SNIPPETS_FROM=https://my-internal-gitlab.example.com java -jar nevergreen-standalone.jar
 
 # More advanced installations
 
