@@ -54,6 +54,7 @@ If you want to use Nevergreen to talk to a self-hosted GitLab instance to allow 
 
 ```
 ALLOW_GITLAB_SNIPPETS_FROM=https://my-internal-gitlab.example.com java -jar nevergreen-standalone.jar
+```
 
 # More advanced installations
 
