@@ -78,6 +78,21 @@ If you make changes to the store and want those changes to be persisted between 
 npm run build:schema-validator
 ```
 
+# Import / Export feature
+
+## GitLab
+
+For testing importing/exporting to GitLab locally you can use Docker with:
+
+```
+sudo docker run --detach \
+        --hostname gitlab.example.com \
+        --publish 443:443 --publish 80:80 \
+        --name gitlab \
+        --restart always \
+        gitlab/gitlab-ce:latest
+```
+
 # What to work on?
 
 We maintain a [list of issues/features on GitHub](https://github.com/build-canaries/nevergreen/issues). The core team will assign any issues they are working on to themselves, so anything else is fair game. If you want to try tackling an issue, make sure to leave a comment so someone else doesn't also start working on it at the same time.
