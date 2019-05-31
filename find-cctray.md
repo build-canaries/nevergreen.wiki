@@ -17,7 +17,7 @@ You can find your *CCTray XML* at these locations for different CI servers
  [Drone](https://drone.io/) | `/api/badges/:owner/:name/cc.xml`
  [Wercker](http://wercker.com/) | `/api/v2/applications/:project-id/cc/build`
  [Gitlab CI](https://about.gitlab.com/product/continuous-integration/) | Not supported, but an [issue has been raised to add support](https://gitlab.com/gitlab-org/gitlab-ce/issues/26858)<br/>The open source tool [GitLab panorama](https://github.com/joblift/gitlab-panorama) could be used as a transformer
- [Concourse](https://concourse-ci.org/) | Not supported, but an [issue has been raised to add support](https://github.com/concourse/concourse/issues/438)<br/>The open source tool [Concourse CCTray](https://github.com/BlacktoBlue/ConcourseCCtray) could be used as a transformer
+ [Concourse](https://concourse-ci.org/) | `/api/v1/teams/{team}/cc.xml`
  [Bamboo](https://www.atlassian.com/software/bamboo) | Not supported, but an [unsupported plugin exists](https://marketplace.atlassian.com/plugins/com.atlassian.plugins.bamboo.cctray.cctray-bamboo-plugin/server/overview)
 [AppVeyor](https://www.appveyor.com/) | Not supported, but an [issue has been raised to add support](https://github.com/appveyor/ci/issues/67)
 [Codeship](https://codeship.com/) | Not supported, but an [issue has been raised to add support](https://community.codeship.com/t/cctray-or-catlight-io-support-on-codeship-pro/6275)
