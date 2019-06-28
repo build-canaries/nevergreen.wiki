@@ -30,10 +30,12 @@ PORT=4000 java -jar nevergreen-standalone.jar
 
 ### AES_KEY
 
-If you are using authentication with your CI server, it is strongly recommended to override the default AES key that Nevergreen uses to encrypt your passwords. The password must be 16bits and you can [generate one here](http://www.cryptool-online.org/index.php?option=com_cto&view=tool&Itemid=136&lang=en), ensure it is 16 characters with no special characters.
+If you are using authentication with your CI server, it is strongly recommended to override the default AES key that Nevergreen uses to encrypt your passwords. 
+
+The key must be 16 characters (128bits).
 
 ```
-AES_KEY="some-generated-key" java -jar nevergreen-standalone.jar
+AES_KEY=thisisa128bitkey java -jar nevergreen-standalone.jar
 ```
 
 ### ALLOW_IFRAME_FROM
