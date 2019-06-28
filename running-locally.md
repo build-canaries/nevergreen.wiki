@@ -44,7 +44,7 @@ If you want to use Nevergreen via an `<iframe>` then you need to whitelist the h
 ALLOW_IFRAME_FROM=192.168.100.115:8000 java -jar nevergreen-standalone.jar
 ```
 
-This will change the http headers to change `frame-ancestors` from `'self'` to your value:
+This will change the http headers to change `frame-ancestors` to your value:
 
 `content-security-policy: default-src 'self'; .......; frame-ancestors '192.168.100.115:8000'`
 
