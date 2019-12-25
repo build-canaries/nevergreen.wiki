@@ -132,3 +132,5 @@ We also have a label [good first issues](https://github.com/build-canaries/never
 * [Vinh Bachsy](https://github.com/vinh0604) - Developer
 * [Arunvel Sriram](https://github.com/arunvelsriram) - Developer
 * [Rafael Ferreira](https://github.com/rafasf) - Developer
+* [Prateek](https://github.com/jainsahab) - Developer
+* [Tharun Rajendran](https://github.com/tharun208) - Developer
