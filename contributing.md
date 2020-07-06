@@ -11,9 +11,9 @@ The following tools are optional but recommended:
 
 ## Java
 
-You will need at least Java 8 as that is required by [Clojure 1.10](http://clojure.org/guides/getting_started).
-
 The [jabba Java version manager](https://github.com/shyiko/jabba) is supported and can be used to install the correct version of Java.
+
+If you choose to install Java manually the correct version can be found in the [.jabbarc](https://github.com/build-canaries/nevergreen/blob/master/.jabbarc) file.
 
 ## Node
 
