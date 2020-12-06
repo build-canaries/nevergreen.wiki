@@ -74,10 +74,6 @@ To actually update the font in the repo you'll need to:
 
 If you make changes to the store and want those changes to be persisted between loads you will need to update the Configuration in `Configuration.ts`, otherwise your new field will be filtered out on load and imports.
 
-```
-npm run build:schema-validator
-```
-
 # Import / Export feature
 
 ## GitLab
