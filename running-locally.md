@@ -64,7 +64,7 @@ ALLOW_GITLAB_SNIPPETS_FROM=https://my-internal-gitlab.example.com java -jar neve
 
 ## Docker
 
-You can also run locally by using Docker. The Nevergreen dockerfile is also available on [Dockerhub](https://registry.hub.docker.com/u/buildcanariesteam/nevergreen/).
+You can also run locally by using Docker. The Nevergreen dockerfile is also available on [Dockerhub](https://registry.hub.docker.com/r/buildcanariesteam/nevergreen).
 
 ## OS Package
 
