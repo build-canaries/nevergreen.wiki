@@ -11,9 +11,9 @@ The following tools are optional but recommended:
 
 ## Java
 
-The [jabba Java version manager](https://github.com/shyiko/jabba) is supported and can be used to install the correct version of Java.
+The [SDKMAN!](https://sdkman.io/) is supported and can be used to install the correct version of Java.
 
-If you choose to install Java manually the correct version can be found in the [.jabbarc](https://github.com/build-canaries/nevergreen/blob/master/.jabbarc) file.
+If you choose to install Java manually the correct version can be found in the [.sdkmanrc](https://github.com/build-canaries/nevergreen/blob/master/.sdkmanrc) file.
 
 ## Node
 
