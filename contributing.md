@@ -57,18 +57,9 @@ Once you are ready, run the [pre-push.sh](https://github.com/build-canaries/neve
 
 Google API fonts can be downloaded for local hosting from [localfont](http://www.localfont.com/).
 
-# Icon font
+# Icons
 
-The icon font is from IcoMoon and only includes the current set of icons used. If you wish to include more icons you can upload the [icomoon.json](https://github.com/build-canaries/nevergreen/blob/master/src/client/common/fonts/icons/icomoon.json) file into the [IcoMoon App](https://icomoon.io/app/#/projects) to recreate the Nevergreen project and get the correct set of icons.
-
-To actually update the font in the repo you'll need to: 
-
-1. [Generate Font](https://icomoon.io/app/#/select/font) in the IcoMoon App and download the zip it creates.
-1. Overwrite the files in [src/client/common/fonts/icons](https://github.com/build-canaries/nevergreen/tree/master/src/client/common/fonts/icons) with the corresponding files in the fonts folder from the zip
-1. Overwrite the contents of [icon_font.scss](https://github.com/build-canaries/nevergreen/blob/master/src/client/common/fonts/icon-font.scss) with the contents of 'style.css' from the zip
-    1. Update the paths e.g. `fonts/icomoon.eot` should be updated to `common/fonts/icons/icomoon.eot`
-    1. You'll need to fix linting issues such as quote usage
-1. Re-download the project from the [IcoMoon projects page](https://icomoon.io/app/#/projects) and update [icomoon.json](https://github.com/build-canaries/nevergreen/blob/master/src/client/common/fonts/icons/icomoon.json) file
+Icons are selected and saved from [IcoMoon](https://icomoon.io/app). The downloaded SVG file should be optimised with [SVGR Playground](https://react-svgr.com/playground/).
 
 # Schema
 
