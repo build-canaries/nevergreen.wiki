@@ -21,7 +21,7 @@ It's recommended to install [Node Version Manager](https://github.com/creationix
 
 If you choose to install Node manually the correct version can be found in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
 
-**Note for Mac OSX users**, installing nvm via Homebrew is not recommended by the nvm team, you should use their [install script](https://github.com/creationix/nvm#install-script) instead.
+**Note for Mac OSX users**, installing nvm via Homebrew is not recommended by the nvm team, you should use their [install script](https://github.com/nvm-sh/nvm#install--update-script) instead.
 
 ## CircleCI CLI
 
