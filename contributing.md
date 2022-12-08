@@ -25,7 +25,7 @@ If you choose to install Node manually the correct version can be found in the [
 
 ## CircleCI CLI
 
-This can be used to validate the CircleCI configuration file is valid before pushing. See https://circleci.com/docs/2.0/local-cli/ for full details on installing and usage.
+This can be used to validate the CircleCI configuration file is valid before pushing. See https://circleci.com/docs/local-cli/ for full details on installing and usage.
 
 ## Leiningen
 
