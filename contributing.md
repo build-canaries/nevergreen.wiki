@@ -53,6 +53,14 @@ As we serve the static files from the Clojure backend, hot reloading is currentl
 
 Once you are ready, run the [pre-push.sh](https://github.com/build-canaries/nevergreen/blob/master/pre-push.sh) which mimics what the CI server will build.
 
+# CI
+
+The [main CI pipeline is on CircleCi](https://app.circleci.com/pipelines/github/build-canaries/nevergreen). For commits to main the full pipeline will run, for commits to other branches only the first "build" stage will run.
+
+We also run all the tests using [GitHub actions](https://github.com/build-canaries/nevergreen/actions/workflows/nevergreen.yml) for all branches.
+
+Either of these pipelines can be used to check your branch is working as expected. However, you should note the CircleCi pipeline does not run the journey tests for branches.
+
 # Fonts
 
 Google API fonts can be downloaded for local hosting from [localfont](http://www.localfont.com/).
