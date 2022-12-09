@@ -5,19 +5,19 @@ You'll need the follow tools installed to run locally:
 * [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Node](https://nodejs.org/)
 
-The following tools are optional but recommended:
+The following tools are optional:
 
 * [CircleCI CLI](https://circleci.com/docs/2.0/local-cli/)
 
-## Java
+## JVM
 
-The [SDKMAN!](https://sdkman.io/) is supported and can be used to install the correct version of Java.
+The [SDKMAN!](https://sdkman.io/) is supported and can be used to install the correct JVM version.
 
-If you choose to install Java manually the correct version can be found in the [.sdkmanrc](https://github.com/build-canaries/nevergreen/blob/master/.sdkmanrc) file.
+If you choose to install the JVM manually the correct version can be found in the [.sdkmanrc](https://github.com/build-canaries/nevergreen/blob/master/.sdkmanrc) file.
 
 ## Node
 
-It's recommended to install [Node Version Manager](https://github.com/creationix/nvm) and use that to install the correct version of Node. 
+[Node Version Manager](https://github.com/creationix/nvm) is supported and can be use to install the correct version of Node. 
 
 If you choose to install Node manually the correct version can be found in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
 
@@ -29,17 +29,21 @@ This can be used to validate the CircleCI configuration file is valid before pus
 
 ## Leiningen
 
-The repo includes a [lein.sh](https://github.com/build-canaries/nevergreen/blob/master/lein.sh) script that will automatically download the latest version of Leiningen if you don't already have it installed.
+The repo includes a [lein.sh](https://github.com/build-canaries/nevergreen/blob/master/lein.sh) script that will automatically download the correct version of Leiningen.
 
-## Mac OSX
+# Developing locally
 
-These tools can be easily installed on OSX using [Homebrew](http://brew.sh/).
+The following major technologies and libraries are used.
 
-## Windows
+* [TypeScript](https://www.typescriptlang.org/)
+* [webpack](https://webpack.js.org/)
+* [React](https://reactjs.org/)
+* [Sass](https://sass-lang.com/)
+* [Clojure](https://clojure.org/)
+* [Leiningen](https://leiningen.org/)
+* [Ring](https://github.com/ring-clojure/ring)
 
-The core team has never tried building on a Windows machine. Please help out by updating this section if any special steps are required!
-
-# Starting the server
+## Running
 
 You can run the [develop.sh](https://github.com/build-canaries/nevergreen/blob/master/develop.sh) script to automatically watch all the sources and recompile, see the script for more information.
 
@@ -49,33 +53,53 @@ You can run the [develop.sh](https://github.com/build-canaries/nevergreen/blob/m
 
 **Note**, sourcing the develop script (`. ./develop.sh`) seems to cause it to fail and hang. Currently not sure why, if anyone knows why and can supply a fix please submit a PR!
 
+### Hot reloading
+
 As we serve the static files from the Clojure backend, hot reloading is currently not supported, so you'll need to manually refresh to see any changes in the browser.
+
+## Verifying changes
 
 Once you are ready, run the [pre-push.sh](https://github.com/build-canaries/nevergreen/blob/master/pre-push.sh) which mimics what the CI server will build.
 
-# CI
+### Prettier
 
-The [main CI pipeline is on CircleCi](https://app.circleci.com/pipelines/github/build-canaries/nevergreen). For commits to main the full pipeline will run, for commits to other branches only the first "build" stage will run.
+The repo uses [Prettier](https://prettier.io/) to format all supported files. The `pre-push` script and CI only run prettier check, which will fail the build if any files aren't correctly formatted.
 
-We also run all the tests using [GitHub actions](https://github.com/build-canaries/nevergreen/actions/workflows/nevergreen.yml) for all branches.
+Formatting using prettier is not done automatically. It is recommended to set up your IDE to automatically run prettier for you. You can also run `npm run prettier` to manually format all files using prettier.
 
-Either of these pipelines can be used to check your branch is working as expected. However, you should note the CircleCi pipeline does not run the journey tests for branches.
+### Linting
 
-# Fonts
+The client uses [ESLint](https://eslint.org/) to check TypeScript and [Stylelint](https://stylelint.io/) to check Sass.
 
-Google API fonts can be downloaded for local hosting from [localfont](http://www.localfont.com/).
+The server uses [eastwood](https://github.com/jonase/eastwood) to check Clojure.
 
-# Icons
+Any style based rules for the client have been removed from the linters as we use Prettier to format consistently.
+
+### Tests
+
+The client uses [Jest](https://jestjs.io/) and the [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) for writing tests.
+
+The server uses [clojure.test](https://clojure.github.io/clojure/clojure.test-api.html) for writing tests.
+
+Journey tests are written using [Cypress](https://www.cypress.io/).
+
+## Fonts
+
+The Google API fonts were downloaded for local hosting from [localfont](http://www.localfont.com/).
+
+## Icons
 
 Icons are selected and saved from [IcoMoon](https://icomoon.io/app). The downloaded SVG file should be optimised with [SVGR Playground](https://react-svgr.com/playground/).
 
-# Schema
+A base `Icon.tsx` component has been created, see existing icons for usage.
 
-If you make changes to the store and want those changes to be persisted between loads you will need to update the Configuration in `Configuration.ts`, otherwise your new field will be filtered out on load and imports.
+## Schema
 
-# Import / Export feature
+If you make changes to the Redux store and want those changes to be persisted between loads you will need to update the Configuration in `Configuration.ts`, otherwise your new field will be filtered out on load and imports.
 
-## GitLab
+## Import / Export feature
+
+### GitLab
 
 For testing importing/exporting to GitLab locally you can use Docker with:
 
@@ -88,6 +112,14 @@ sudo docker run --detach \
         gitlab/gitlab-ce:latest
 ```
 
+# CI
+
+The [main CI pipeline is on CircleCi](https://app.circleci.com/pipelines/github/build-canaries/nevergreen). For commits to main the full pipeline will run, for commits to other branches only the first "build" stage will run.
+
+We also run all the tests using [GitHub actions](https://github.com/build-canaries/nevergreen/actions/workflows/nevergreen.yml) for all branches.
+
+Either of these pipelines can be used to check your branch is working as expected. However, you should note the CircleCi pipeline does not run the journey tests for branches.
+
 # What to work on?
 
 We maintain a [list of issues/features on GitHub](https://github.com/build-canaries/nevergreen/issues). The core team will assign any issues they are working on to themselves, so anything else is fair game. If you want to try tackling an issue, make sure to leave a comment so someone else doesn't also start working on it at the same time.
@@ -98,18 +130,11 @@ We also have a label [good first issues](https://github.com/build-canaries/never
 
 # Some gotchas
 
-## Building/running the client errors
-
 * Try running `ulimit -n` and if this is low (e.g. 256) try updating it with `ulimit -n 1024`.
-
 * Ensure your node version matches the version listed in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
-
 * If you previously installed node not via `nvm` your path might not get update correctly even if you install node for Nevergreen using `nvm`. Check your `~/.bashrc` or `~/.bash_profile` files to see if they manually add a path to node.
-
 * Try deleting your `node_modules` folder and re-running `npm install`.
-
 * (MacOSX) Make sure `nvm` was installed via their install script and not Homebrew.
-
 * Run `develop.sh` and `pre-push.sh` without sourcing.
 
 # Contributors
