@@ -91,7 +91,22 @@ The Google API fonts were downloaded for local hosting from [localfont](http://w
 
 Icons are selected and saved from [IcoMoon](https://icomoon.io/app). The downloaded SVG file should be optimised with [SVGR Playground](https://react-svgr.com/playground/).
 
-A base `Icon.tsx` component has been created, see existing icons for usage.
+A base `Icon.tsx` component has been created, so you should just be able to take the optimised `path` and pass it as a child to `Icon` e.g.
+
+```jsx
+import React, { ReactElement, SVGProps } from 'react'
+import { Icon } from './Icon'
+
+export function MyNewIcon(props: SVGProps<SVGSVGElement>): ReactElement {
+  return (
+    <Icon {...props}>
+      <path fill="#444" d="some path data"/>
+    </Icon>
+  )
+}
+```
+
+See existing icons for real examples.
 
 ## Schema
 
