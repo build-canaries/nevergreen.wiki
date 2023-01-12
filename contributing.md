@@ -154,3 +154,4 @@ We also have a label [good first issues](https://github.com/build-canaries/never
 * [Rafael Ferreira](https://github.com/rafasf) - Developer
 * [Prateek](https://github.com/jainsahab) - Developer
 * [Tharun Rajendran](https://github.com/tharun208) - Developer
+* [Chris Shepherd](https://github.com/thesheps) - Developer
