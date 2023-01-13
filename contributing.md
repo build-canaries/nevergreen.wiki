@@ -36,6 +36,7 @@ The repo includes a [lein.sh](https://github.com/build-canaries/nevergreen/blob/
 The following major technologies and libraries are used.
 
 * [TypeScript](https://www.typescriptlang.org/)
+* [io-ts](https://github.com/gcanti/io-ts)
 * [webpack](https://webpack.js.org/)
 * [React](https://reactjs.org/)
 * [Sass](https://sass-lang.com/)
@@ -52,10 +53,6 @@ You can run the [develop.sh](https://github.com/build-canaries/nevergreen/blob/m
 ```
 
 **Note**, sourcing the develop script (`. ./develop.sh`) seems to cause it to fail and hang. Currently not sure why, if anyone knows why and can supply a fix please submit a PR!
-
-### Hot reloading
-
-As we serve the static files from the Clojure backend, hot reloading is currently not supported, so you'll need to manually refresh to see any changes in the browser.
 
 ## Verifying changes
 
@@ -83,6 +80,26 @@ The server uses [clojure.test](https://clojure.github.io/clojure/clojure.test-ap
 
 Journey tests are written using [Cypress](https://www.cypress.io/).
 
+# Features
+
+## State vs Configuration
+
+Data imported or loaded from local storage is considered `UntrustedData`, which is just an object with unknown entries.
+
+The first thing we do with `UntrustedData` data is migrate it, which produces `UntrustedData`.
+
+We define the Redux reducer state using `io-ts` which gives us runtime types allowing us to verify and filter this `UntrustedData` to `Configuration`.
+
+The `Configuration` is then dispatched as an action, and each reducer uses that to set it's own `State`.
+
+## Migrations
+
+Migrations were based on [Flyway](https://flywaydb.org/) database migrations. They operate entirely on `UntrustedData` and they must mutate the data given rather than return new data. The decision to mutate was made as it just turned out trying to write pure migrations resulted in more complicated, harder to read code 🤷
+
+## Hot reloading
+
+As we serve the static files from the Clojure backend, hot reloading is currently not supported, so you'll need to manually refresh to see any changes in the browser.
+
 ## Fonts
 
 The Google API fonts were downloaded for local hosting from [localfont](http://www.localfont.com/).
@@ -108,11 +125,7 @@ export function MyNewIcon(props: SVGProps<SVGSVGElement>): ReactElement {
 
 See existing icons for real examples.
 
-## Schema
-
-If you make changes to the Redux store and want those changes to be persisted between loads you will need to update the Configuration in `Configuration.ts`, otherwise your new field will be filtered out on load and imports.
-
-## Import / Export feature
+## Backup
 
 ### GitLab
 
