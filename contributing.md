@@ -17,7 +17,7 @@ If you choose to install the JVM manually the correct version can be found in th
 
 ## Node
 
-[Node Version Manager](https://github.com/creationix/nvm) is supported and can be use to install the correct version of Node. 
+[Node Version Manager](https://github.com/creationix/nvm) is supported and can be used to install the correct version of Node. 
 
 If you choose to install Node manually the correct version can be found in the [.nvmrc](https://github.com/build-canaries/nevergreen/blob/master/.nvmrc) file.
 
@@ -36,7 +36,7 @@ The repo includes a [lein.sh](https://github.com/build-canaries/nevergreen/blob/
 The following major technologies and libraries are used.
 
 * [TypeScript](https://www.typescriptlang.org/)
-* [io-ts](https://github.com/gcanti/io-ts)
+* [zod](https://github.com/colinhacks/zod)
 * [webpack](https://webpack.js.org/)
 * [React](https://reactjs.org/)
 * [Sass](https://sass-lang.com/)
@@ -88,13 +88,15 @@ Data imported or loaded from local storage is considered `UntrustedData`, which 
 
 The first thing we do with `UntrustedData` data is migrate it, which produces `UntrustedData`.
 
-We define the Redux reducer state using `io-ts` which gives us runtime types allowing us to verify and filter this `UntrustedData` to `Configuration`.
+We define the Redux reducer state using `zod` which gives us runtime types allowing us to verify and filter this `UntrustedData` to `Configuration`.
 
 The `Configuration` is then dispatched as an action, and each reducer uses that to set it's own `State`.
 
 ## Migrations
 
-Migrations were based on [Flyway](https://flywaydb.org/) database migrations. They operate entirely on `UntrustedData` and they must mutate the data given rather than return new data. The decision to mutate was made as it just turned out trying to write pure migrations resulted in more complicated, harder to read code 🤷
+Migrations were based on [Flyway](https://flywaydb.org/) database migrations. They operate entirely on `UntrustedData` and they must mutate the data given rather than return new data. 
+
+Note: the decision to mutate was made as it just turned out trying to write pure migrations resulted in more complicated, harder to read code 🤷
 
 ## Hot reloading
 
