@@ -80,6 +80,10 @@ The server uses [clojure.test](https://clojure.github.io/clojure/clojure.test-ap
 
 Journey tests are written using [Cypress](https://www.cypress.io/).
 
+## Commits
+
+Commit messages should use the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) format.
+
 # Features
 
 ## State vs Configuration
