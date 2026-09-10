@@ -6,7 +6,7 @@ If you'd like to run it yourself the easiest way is to download and run the jar 
 wget $( curl https://api.github.com/repos/build-canaries/nevergreen/releases/latest | grep browser_download_url | head -n 1 | cut -d '"' -f 4 )
 ```
 
-Then you can run the jar using the follow standard java jar command:
+Then you can run the jar using the standard java jar command:
 
 ```
 java -jar nevergreen-standalone.jar
